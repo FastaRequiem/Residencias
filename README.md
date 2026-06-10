@@ -166,6 +166,4 @@ Residencias/
 ## Pendiente / Próximas funcionalidades
 
 - [ ] Inicio de sesión con Microsoft (Azure AD / Teams)
-- [ ] Restricción de registro de equipos solo para usuarios autenticados
-- [ ] Reglas de seguridad de Firestore basadas en roles (reemplazar modo de prueba)
-- [ ] Vista diferenciada para estudiantes vs. docentes
+
